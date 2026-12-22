@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: joindevops/mysql:1.0.0
+        image: hariprasad123456/mysql:1.1.1
 ---
 kind: Service
 apiVersion: v1
