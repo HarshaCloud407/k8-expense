@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: joindevops/backend:1.0.0
+        image: hariprasad123456/backend:1.1.1
 ---
 kind: Service
 apiVersion: v1
